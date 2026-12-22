@@ -1,0 +1,20 @@
+# Team-Stand (lokal beim Testen, auf Railway im Volume)
+data/
+
+# Abhängigkeiten / Testausgaben
+node_modules/
+_test/
+npm-debug.log*
+
+# Geheimnisse (NIE committen)
+.env
+.env.*
+*.local
+secrets.*
+
+# Betriebssystem / Office-Temp
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp

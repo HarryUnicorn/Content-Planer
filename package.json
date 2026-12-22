@@ -1,0 +1,12 @@
+{
+  "name": "sw-content-planer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sit&Watch Content-Planer Social Media: Aufgaben, Regelwerk, Vorlauf und Mediathek, passwortgeschützt auf Railway mit gemeinsamem Team-Stand",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
